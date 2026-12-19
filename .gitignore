@@ -1,0 +1,30 @@
+# R
+*.rds
+*.RData
+*.Rhistory
+*.Rproj
+.Rproj.user/
+
+# Data (keep only the README as pointer)
+data/*
+!data/README.md
+
+# Results / figures (large, hosted separately)
+results/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.tif
+*.tiff
+*.eps
+
+# Env (keep session_info.txt)
+env/*.yml
+env/requirements.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
